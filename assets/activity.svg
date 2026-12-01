@@ -18,11 +18,11 @@
 <text x="44" y="68" class="sous">Contributions publiques, mises à jour chaque jour</text>
 <text x="44" y="114" class="valeur">2 479</text>
 <text x="44" y="134" class="legende">Contributions</text>
-<text x="226" y="114" class="valeur">342</text>
+<text x="226" y="114" class="valeur">337</text>
 <text x="226" y="134" class="legende">Commits</text>
 <text x="409" y="114" class="valeur">1</text>
 <text x="409" y="134" class="legende">Pull requests</text>
-<text x="591" y="114" class="valeur">24</text>
+<text x="591" y="114" class="valeur">23</text>
 <text x="591" y="134" class="legende">Dépôts publics</text>
 <text x="774" y="114" class="valeur">1</text>
 <text x="774" y="134" class="legende">Étoiles reçues</text>
@@ -392,24 +392,25 @@
 <rect x="911" y="252" width="14" height="14" rx="3" class="l0"><title>2026-11-28 : 0</title></rect>
 <rect x="928" y="150" width="14" height="14" rx="3" class="l0"><title>2026-11-29 : 0</title></rect>
 <rect x="928" y="167" width="14" height="14" rx="3" class="l0"><title>2026-11-30 : 0</title></rect>
+<rect x="928" y="184" width="14" height="14" rx="3" class="l0"><title>2026-12-01 : 0</title></rect>
 <text x="44" y="303" class="titre" style="font-size:16px">Langages</text>
-<rect x="44.0" y="317" width="323.7" height="10" fill="#3572A5"/>
-<rect x="367.7" y="317" width="313.5" height="10" fill="#00B4AB"/>
-<rect x="681.3" y="317" width="179.2" height="10" fill="#3178c6"/>
-<rect x="860.4" y="317" width="44.4" height="10" fill="#f1e05a"/>
-<rect x="904.9" y="317" width="27.7" height="10" fill="#f7523f"/>
-<rect x="932.6" y="317" width="23.4" height="10" fill="#DA5B0B"/>
+<rect x="44.0" y="317" width="334.1" height="10" fill="#3572A5"/>
+<rect x="378.1" y="317" width="323.6" height="10" fill="#00B4AB"/>
+<rect x="701.7" y="317" width="184.9" height="10" fill="#3178c6"/>
+<rect x="886.6" y="317" width="28.6" height="10" fill="#f7523f"/>
+<rect x="915.2" y="317" width="24.2" height="10" fill="#DA5B0B"/>
+<rect x="939.4" y="317" width="16.6" height="10" fill="#4F5D95"/>
 <rect x="44" y="317" width="912" height="10" rx="5" fill="none" stroke="var(--bord)"/>
 <circle cx="49" cy="351" r="5" fill="#3572A5"/>
-<text x="60" y="356" class="legende">Python 35 %</text>
+<text x="60" y="356" class="legende">Python 37 %</text>
 <circle cx="169" cy="351" r="5" fill="#00B4AB"/>
-<text x="180" y="356" class="legende">Dart 34 %</text>
+<text x="180" y="356" class="legende">Dart 35 %</text>
 <circle cx="273" cy="351" r="5" fill="#3178c6"/>
 <text x="284" y="356" class="legende">TypeScript 20 %</text>
-<circle cx="426" cy="351" r="5" fill="#f1e05a"/>
-<text x="437" y="356" class="legende">JavaScript 5 %</text>
-<circle cx="571" cy="351" r="5" fill="#f7523f"/>
-<text x="582" y="356" class="legende">Blade 3 %</text>
-<circle cx="675" cy="351" r="5" fill="#DA5B0B"/>
-<text x="686" y="356" class="legende">Jupyter Notebook 3 %</text>
+<circle cx="426" cy="351" r="5" fill="#f7523f"/>
+<text x="437" y="356" class="legende">Blade 3 %</text>
+<circle cx="530" cy="351" r="5" fill="#DA5B0B"/>
+<text x="541" y="356" class="legende">Jupyter Notebook 3 %</text>
+<circle cx="724" cy="351" r="5" fill="#4F5D95"/>
+<text x="735" y="356" class="legende">PHP 2 %</text>
 </svg>
